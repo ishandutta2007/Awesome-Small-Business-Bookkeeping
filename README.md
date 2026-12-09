@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Small-Business-Bookkeeping?style=flat-square&logo=github&color=gold" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Small-Business-Bookkeeping?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" />
   <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Small-Business-Bookkeeping?style=flat-square&logo=github&color=blue" alt="GitHub Forks" />
   <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Small-Business-Bookkeeping?style=flat-square&logo=github&color=green" alt="Last Commit" />
   <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Small-Business-Bookkeeping?style=flat-square&color=orange" alt="License" />
@@ -39,9 +39,9 @@ The global small business accounting software market was valued at **~$14.7B in 
 
 ## 🌟 Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Star badges link to each project's stargazers page.
+Sorted by GitHub_Stars (descending). Stars_Badges link to each project's stargazers page.
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Metabase](https://github.com/metabase/metabase)** | [![GitHub Repo stars](https://img.shields.io/github/stars/metabase/metabase?style=social)](https://github.com/metabase/metabase/stargazers) | Connect directly to open-source bookkeeping SQL databases to build custom cash runway, AR aging, and expense dashboards. |
 | **[n8n](https://github.com/n8n-io/n8n)** | [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social)](https://github.com/n8n-io/n8n/stargazers) | Fair-code workflow automation platform used to sync Stripe/Shopify transactions into bookkeeping ledgers, automate receipt capture, and send overdue reminders. |
