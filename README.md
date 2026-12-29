@@ -32,6 +32,7 @@ The global small business accounting software market was valued at **~$14.7B in 
 | **[FreeAgent](https://freeagent.com)** | **£19/mo** (Sole Trader) | 30-day free trial; no forever free tier | **Private** (~£50M+ ARR) | Automated bank feeds, expense tracking, time logging, tax timelines, MTD-ready |
 | **[KashFlow](https://kashflow.com)** | **£14/mo** (Starter) | 30-day free trial; no forever free tier | **Private** (~£10M revenue) | UK-focused, straightforward invoicing, VAT filing, bank reconciliation, payroll add-on |
 | **[Clear Books](https://clearbooks.co.uk)** | **£10/mo** (Micro) | 30-day free trial; no forever free tier | **Private** (~£5M revenue) | MTD VAT compliance, multi-currency ledgers, CIS tracking, project accounting |
+| **[Octobooks](https://octobooks.ai)** | **£15/mo** (Solo) | 7-day free trial, no card needed; no forever free tier | **Private** (Octobooks Ltd, UK, early stage) | UK, German and Austrian bookkeeping, bank, invoices and VAT; Amazon and Shopify settlements; books kept from inside Claude via its own MCP connector; REST API |
 
 > **💡 Note**: Prices shown are starting tier prices (billed monthly unless noted). Most platforms offer discounts for annual billing. "Company Size" reflects parent company valuation or revenue where available.
 
